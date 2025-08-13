@@ -1,0 +1,56 @@
+nodes:
+  - node_id: text-manipulation#1
+    task: self::text-manipulation
+    inputs_from:
+      - handle: operation
+        value: split
+      - handle: trimChars
+        value: null
+      - handle: padLength
+        value: null
+      - handle: padChars
+        value: null
+      - handle: searchValue
+        value: null
+      - handle: replaceValue
+        value: null
+      - handle: regexFlags
+        value: null
+      - handle: regexPattern
+        value: null
+      - handle: repeatTimes
+        value: null
+      - handle: startPosition
+        value: null
+      - handle: endPosition
+        value: null
+      - handle: splitSeparator
+        value: ","
+      - handle: splitLimit
+        value: null
+      - handle: newlineType
+        value: null
+      - handle: replacementText
+        value: null
+      - handle: customFunction
+        value: null
+      - handle: encoding
+        value:
+      - handle: locale
+        value: null
+      - handle: text
+        value: HELLO WORLD
+      - handle: level
+        value:
+      - handle: onlyStripTags
+        value:
+          []
+      - handle: texts
+        value:
+          []
+      - handle: joinSeparator
+        value:
+      - handle: substrStart
+        value: null
+      - handle: substrLength
+        value: null

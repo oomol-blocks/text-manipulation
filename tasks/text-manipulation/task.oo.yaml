@@ -1,0 +1,241 @@
+ui:
+  default_width: 450
+inputs_def:
+  - handle: text
+    json_schema:
+      type: string
+  - handle: operation
+    json_schema:
+      enum:
+        - uppercase
+        - lowercase
+        - capitalize
+        - titleCase
+        - camelCase
+        - kebabCase
+        - snakeCase
+        - trim
+        - trimLeft
+        - trimRight
+        - pad
+        - padLeft
+        - padRight
+        - stripHtml
+        - decodeHtmlEntities
+        - encodeHtmlEntities
+        - toBase64
+        - fromBase64
+        - urlEncode
+        - urlDecode
+        - replace
+        - replaceAll
+        - replaceRegex
+        - removeNumbers
+        - removeLetters
+        - keepAlphanumeric
+        - removeNewlines
+        - normalizeNewlines
+        - removeExtraWhitespace
+        - reverse
+        - repeat
+        - substring
+        - split
+        - custom
+      ui:options:
+        labels:
+          - 转换为大写
+          - 转换为小写
+          - 首字母大写
+          - 标题格式
+          - 驼峰命名
+          - 烤肉串命名
+          - 蛇形命名
+          - 修剪空白
+          - 左侧修剪
+          - 右侧修剪
+          - 填充字符
+          - 左侧填充
+          - 右侧填充
+          - 移除HTML标签
+          - 解码HTML实体
+          - 编码HTML实体
+          - Base64编码
+          - Base64解码
+          - URL编码
+          - URL解码
+          - 替换文本
+          - 替换所有匹配
+          - 正则表达式替换
+          - 移除数字
+          - 移除字母
+          - 仅保留字母数字
+          - 移除换行符
+          - 标准化换行符
+          - 移除多余空白
+          - 反转字符串
+          - 重复字符串
+          - 提取子字符串
+          - 分割字符串
+          - 自定义函数
+  - group: Group
+    collapsed: false
+  - handle: locale
+    json_schema:
+      type: string
+    nullable: true
+  - handle: level
+    json_schema:
+      enum:
+        - xml
+        - HTML
+      ui:options:
+        labels:
+          - XML
+          - html
+    nullable: true
+  - handle: onlyStripTags
+    json_schema:
+      type: array
+      items:
+        type: string
+    nullable: true
+  - handle: trimChars
+    json_schema:
+      type: string
+    nullable: true
+  - handle: padLength
+    json_schema:
+      type: number
+    nullable: true
+  - handle: padChars
+    json_schema:
+      source: a1
+    nullable: true
+  - handle: searchValue
+    json_schema:
+      source: a1
+    nullable: true
+  - handle: replaceValue
+    json_schema:
+      source: a1
+    nullable: true
+  - handle: regexPattern
+    json_schema:
+      source: a1
+    nullable: true
+  - handle: regexFlags
+    json_schema:
+      source: a1
+    nullable: true
+  - handle: repeatTimes
+    json_schema:
+      type: number
+    nullable: true
+  - handle: startPosition
+    json_schema:
+      source: a2
+    nullable: true
+  - handle: endPosition
+    json_schema:
+      source: a2
+    nullable: true
+  - handle: substrStart
+    json_schema:
+      type: number
+    nullable: true
+  - handle: substrLength
+    json_schema:
+      type: number
+    nullable: true
+  - handle: splitSeparator
+    json_schema:
+      type: string
+    nullable: true
+  - handle: splitLimit
+    json_schema:
+      source: a2
+    nullable: true
+  - handle: newlineType
+    json_schema:
+      enum:
+        - unix
+        - windows
+        - mac
+      ui:options:
+        labels:
+          - Unix
+          - Windows
+          - Mac
+    nullable: true
+  - handle: replacementText
+    json_schema:
+      type: string
+    nullable: true
+  - handle: customFunction
+    json_schema:
+      type: string
+    nullable: true
+  - handle: encoding
+    json_schema:
+      type: string
+    nullable: true
+  - handle: texts
+    json_schema:
+      type: array
+      items:
+        type: string
+    nullable: true
+  - handle: joinSeparator
+    json_schema:
+      source: a3
+    nullable: true
+outputs_def:
+  - handle: result
+    json_schema:
+      {}
+  - handle: original
+    json_schema:
+      type: string
+  - handle: operation
+    json_schema:
+      source: a4
+  - handle: stats
+    json_schema:
+      type: object
+      additionalProperties: false
+      properties:
+        originalLength:
+          type: number
+        charactersChanged:
+          source: a5
+        resultLength:
+          source: a5
+        processingTime:
+          source: a5
+    nullable: false
+  - handle: error
+    json_schema:
+      type: string
+    nullable: true
+  - handle: splitResult
+    json_schema:
+      type: array
+      items:
+        type: string
+    nullable: true
+  - handle: bufferResult
+    json_schema:
+      {}
+    nullable: true
+  - handle: metadata
+    json_schema:
+      type: object
+      additionalProperties: false
+    nullable: true
+executor:
+  name: nodejs
+  options:
+    entry: main.ts
+    spawn: false
+title: text-manipulation
+icon: ":skill-icons:typescript:"

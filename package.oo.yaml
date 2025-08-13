@@ -1,0 +1,12 @@
+version: 0.0.1
+scripts:
+  # Script executed when the container is first loaded
+  # eg: bootstrap: poetry add pandas
+  bootstrap: |
+    npm install
+    poetry install --no-root
+name: text-manipulation
+description: 一个基于 OOMOL 工作流的 TypeScript/JavaScript 文本处理库，支持编码转换、HTML/XML 处理、字符串变换等多种操作。
+displayName: Text Manipulation
+icon: ./icon.png
+repository: https://github.com/oomol-blocks/text-manipulation

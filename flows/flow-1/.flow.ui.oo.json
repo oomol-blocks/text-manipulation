@@ -1,0 +1,35 @@
+{
+  "nodes": {
+    "text-manipulation#1": {
+      "contentWidth": 450,
+      "rfNode": {
+        "position": {
+          "x": 184.54556895452077,
+          "y": 145.07869845830754
+        }
+      },
+      "sections": {
+        "inputs": {
+          "collapsed": {
+            "onlyStripTags": {
+              "[]": true
+            },
+            "batchOperations": {
+              "[]": false
+            },
+            "texts": {
+              "[]": true
+            }
+          }
+        },
+        "outputs": {
+          "collapsed": {
+            "stats": {
+              "[]": true
+            }
+          }
+        }
+      }
+    }
+  }
+}
